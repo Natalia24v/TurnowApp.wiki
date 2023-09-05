@@ -1,1 +1,1 @@
-**Aquí iran los enlaces a las descargas a medida que diferentes versiones de la aplicación vayan viendo la luz. **
+**Aquí iran los enlaces a las descargas a medida que diferentes versiones de la aplicación vayan viendo la luz**
