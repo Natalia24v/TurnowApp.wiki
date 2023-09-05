@@ -1,0 +1,1 @@
+Aqui enumeraremos y detallaremos cada reunión que el equipo tenga concerniente al desarrollo de TurNow
