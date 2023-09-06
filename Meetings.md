@@ -4,3 +4,6 @@ Aqui enumeraremos y detallaremos cada reunión que el equipo tenga concerniente 
 La primera reunión que tuvimos fue el dia 29 de agosto con la finalidad de terminar de redondear detalles básicos de la app de una charla previa que se habia tenido mediante otros medios. Este dia se definió de manera concreta que tipo de aplicación de turnos iba a ser, como iba a funcionar la base de datos y el aspectos de personalización tales como el nombre o el logo. 
 
 
+# Segunda meeting
+La segunda meet fue el 05 de septiembre con la intención de comenzar a crear la documentación necesaria de la aplicación. A partir de este dia se creó la wiki, el documento IEEE 830, entre otros.
+
