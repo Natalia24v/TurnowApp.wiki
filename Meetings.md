@@ -7,3 +7,6 @@ La primera reunión que tuvimos fue el dia 29 de agosto con la finalidad de term
 # Segunda meeting
 La segunda meet fue el 05 de septiembre con la intención de comenzar a crear la documentación necesaria de la aplicación. A partir de este dia se creó la wiki, el documento IEEE 830, entre otros.
 
+# Tercera meeting
+La tercera meet fue el 21 de septiembre para seguir avanzando en el proyecto. Se organizaron los trabajos a realizar. Creacion de ramas individuales e issues.  
+
