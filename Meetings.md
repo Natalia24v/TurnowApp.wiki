@@ -7,8 +7,11 @@ La primera reunión que tuvimos fue el dia 29 de agosto con la finalidad de term
 La segunda meet fue el 05 de septiembre con la intención de comenzar a crear la documentación necesaria de la aplicación. A partir de este dia se creó la wiki, el documento IEEE 830, entre otros.
 
 # Tercera meeting
-La tercera meet fue el 21 de septiembre para seguir avanzando en el proyecto. Se organizaron los trabajos a realizar. Creacion de ramas individuales e issues. 
+La tercera meet fue el 16 de septiembre para seguir avanzando en el proyecto. Se organizaron los trabajos a realizar. Creacion de ramas individuales e issues. 
 
 # Cuarta meeting 
-La cuarta meet fue el ,,,,, de septiembre donde inicialmente cada uno mostro el avance que traia de sus trabajos. Se presentaron al equipo los bosquejos de la app, los esquemas de base de datos y UML. Se compartieron criterios de diseño y versiones a utilizar. 
+La cuarta meet fue el 21 de septiembre donde inicialmente cada uno mostro el avance que traia de sus trabajos. Se presentaron al equipo los bosquejos de la app, los esquemas de base de datos y UML. Se compartieron criterios de diseño y versiones a utilizar. 
+
+# Quinta meeting
+La quinta meet fue el 25 de septiembre se realizaron interconsultas entre los miembros del equipo sobre el uso y funcionalidades de la plataforma de diseño solucionando errores y afinando detalles sobre diseño de la app. Se compartieron herramientas y tutoriales encontrados para poder avanzar mas con el aprendizaje y llevar adelante el trabajo en equipo. 
 
