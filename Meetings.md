@@ -3,10 +3,12 @@ Aqui enumeraremos y detallaremos cada reunión que el equipo tenga concerniente 
 # Primera meeting
 La primera reunión que tuvimos fue el dia 29 de agosto con la finalidad de terminar de redondear detalles básicos de la app de una charla previa que se habia tenido mediante otros medios. Este dia se definió de manera concreta que tipo de aplicación de turnos iba a ser, como iba a funcionar la base de datos y el aspectos de personalización tales como el nombre o el logo. 
 
-
 # Segunda meeting
 La segunda meet fue el 05 de septiembre con la intención de comenzar a crear la documentación necesaria de la aplicación. A partir de este dia se creó la wiki, el documento IEEE 830, entre otros.
 
 # Tercera meeting
-La tercera meet fue el 21 de septiembre para seguir avanzando en el proyecto. Se organizaron los trabajos a realizar. Creacion de ramas individuales e issues.  
+La tercera meet fue el 21 de septiembre para seguir avanzando en el proyecto. Se organizaron los trabajos a realizar. Creacion de ramas individuales e issues. 
+
+# Cuarta meeting 
+La cuarta meet fue el ,,,,, de septiembre donde inicialmente cada uno mostro el avance que traia de sus trabajos. Se presentaron al equipo los bosquejos de la app, los esquemas de base de datos y UML. Se compartieron criterios de diseño y versiones a utilizar. 
 
